@@ -1,5 +1,5 @@
 # 📄 RAG Document Intelligence
-
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://rag-document-intelligence-n683jexmnu2xouhzzxfzc4.streamlit.app)
 ![Python](https://img.shields.io/badge/Python-3.14-blue.svg)
 ![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B.svg)
 ![LangChain](https://img.shields.io/badge/LangChain-Integration-green.svg)
