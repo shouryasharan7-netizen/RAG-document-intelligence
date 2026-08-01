@@ -1,3 +1,10 @@
+__import__('pysqlite3')
+import sys
+sys.modules['sqlite3'] = sys.modules.pop('pysqlite3')
+
+import streamlit as st
+from processor import load_and_chunk
+# ... rest of your imports ...
 import streamlit as st
 from processor import load_and_chunk
 from vectorstore import create_vector_store

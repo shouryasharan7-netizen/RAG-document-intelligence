@@ -1,1 +1,11 @@
-pip freeze > requirements.txt
+streamlit
+pypdf
+langchain
+langchain-community
+langchain-huggingface
+langchain-chroma
+langchain-text-splitters
+langchain-openrouter
+langchain-classic
+sentence-transformers
+pysqlite3-binary
