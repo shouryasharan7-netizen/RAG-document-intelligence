@@ -1,6 +1,6 @@
 # 📄 RAG Document Intelligence
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://rag-document-intelligence-n683jexmnu2xouhzzxfzc4.streamlit.app)
-![Python](https://img.shields.io/badge/Python-3.14-blue.svg)
+![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)
 ![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B.svg)
 ![LangChain](https://img.shields.io/badge/LangChain-Integration-green.svg)
 
@@ -22,8 +22,8 @@ A robust Retrieval-Augmented Generation (RAG) application that enables users to 
 ## ⚙️ Local Installation
 1. **Clone the repository:**
    ```bash
-   git clone <your-repo-url>
-   cd rag-document-intelligence
+   git clone https://github.com/shouryasharan7-netizen/RAG-document-intelligence.git
+   cd RAG-document-intelligence
    ```
 2. **Create a virtual environment:**
    ```bash
